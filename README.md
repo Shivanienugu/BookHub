@@ -1,13 +1,22 @@
-# 📚 Book Hub
+# 📚 BookHub – Book Browsing Application
 
-Book Hub is a responsive React web application that allows users to explore books, discover top-rated titles, search for books, filter books by reading status, and view detailed information about individual books.
+BookHub is a responsive React web application that allows users to explore books, discover top-rated titles, search for books, filter books by reading status, and view detailed information about individual books.
 
-Live Link:https:https://BookHub12.ccbp.tech
+## 🌐 Live Demo
 
-Screenshot:
-<img width="1892" height="962" alt="image" src="https://github.com/user-attachments/assets/d97c6d58-49a1-4993-af65-0f7d5bf8c66a" />
-<img width="1885" height="965" alt="image" src="https://github.com/user-attachments/assets/3cb2da60-e4d8-4dbe-87da-366959cdb0d7" />
-<img width="1882" height="967" alt="image" src="https://github.com/user-attachments/assets/1f662929-df74-4347-bcbd-06b3f9e7f81b" />
+**[Explore BookHub](https://bookhub1-brown.vercel.app)**
+
+## 📸 Application Screenshots
+
+### Login Page
+![BookHub Login](screenshots/Login.png)
+
+### Home Page
+![BookHub Home](screenshots/Home-top.png)
+![BookHub Home](screenshots/Home-books.png)
+
+### Bookshelves Page
+![BookHub Bookshelves](screenshots/bookshelves.png)
 
 ## 🚀 Features
 
@@ -17,7 +26,7 @@ Screenshot:
 - **Bookshelves:** Browse books by reading status.
 - **Search Books:** Search for books by title or author.
 - **Book Details:** View book information, author details, and ratings.
-- **Logout:** Securely log out and remove authentication tokens.
+- **Logout:** Log out and remove authentication tokens.
 - **Responsive Design:** Supports desktop, tablet, and mobile devices.
 - **API Integration:** Fetch book data from REST APIs.
 
@@ -38,8 +47,12 @@ Screenshot:
 ## 📂 Project Structure
 
 ```text
-BookHubProject/
+BookHub/
 ├── public/
+├── screenshots/
+│   ├── login.png
+│   ├── home.png
+│   └── bookshelves.png
 ├── src/
 │   ├── components/
 │   │   ├── Header/
@@ -51,13 +64,13 @@ BookHubProject/
 │   │   ├── ProtectedRoute/
 │   │   └── NotFound/
 │   ├── constants/
-│   │   └── apiStatusCodesConstants.js
 │   ├── App.jsx
 │   ├── App.css
 │   ├── main.jsx
 │   └── endpoints.js
 ├── index.html
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
@@ -66,13 +79,13 @@ BookHubProject/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shivanienugu/BookHub.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd BookHubProject
+cd BookHub
 ```
 
 ### 3. Install dependencies
@@ -109,9 +122,18 @@ The application communicates with REST APIs to retrieve:
 ## 📱 Responsive Design
 
 The application is designed to work across:
+
 - Desktop computers
 - Tablets
 - Mobile devices
+
+## 🚀 Deployment
+
+The application is deployed using **Vercel** and integrated with GitHub for continuous deployment.
+
+Every push to the connected production branch can automatically trigger a new deployment.
+
+**Live Website:** https://bookhub1-brown.vercel.app
 
 ## 🎯 Learning Outcomes
 
@@ -125,7 +147,9 @@ Through this project, I practiced:
 - Conditional rendering.
 - Search and filtering functionality.
 - Responsive web design.
+- Deploying React applications using Vercel.
+- Version control using Git and GitHub.
 
 ## 👩‍💻 Author
 
-Developed as an individual React project to practice frontend development and API integration.
+Developed as an individual React project to practice frontend development, API integration, authentication, and responsive web application development.

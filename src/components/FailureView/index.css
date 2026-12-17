@@ -1,0 +1,4 @@
+/* Styles for FailureView. */
+.failure-view{display:grid;gap:14px;justify-items:center;text-align:center;padding:40px 16px;color:var(--muted)}
+
+.failure-icon{font-size:48px}

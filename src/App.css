@@ -1,0 +1,92 @@
+/* Shared styles used across the application. */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root{--primary:#a9573e;--primary-dark:#87432f;--text:#26372f;--muted:#718078;--bg:#f5f1e9;--card:#fffdf8;--border:#e5dccf;--error:#c2413b;--font:"DM Sans",system-ui,sans-serif}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.65}
+
+h1,h2,h3,p,ul{margin:0;padding:0}
+
+h1,h2{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.025em}
+
+ul{list-style:none}
+
+a{color:inherit;text-decoration:none}
+
+button,input{font:inherit}
+
+:focus-visible{outline:3px solid #d8a18e;outline-offset:3px}
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.logo-text{font-size:24px;font-weight:700;color:var(--text)}
+
+.primary-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--primary);color:#fff;border:0;border-radius:7px;padding:11px 25px;font-weight:700;cursor:pointer;min-height:44px;box-shadow:0 8px 20px #a9573e2b}
+
+.primary-btn:hover{background:var(--primary-dark);transform:translateY(-2px)}
+
+.primary-btn:disabled{opacity:.6;cursor:not-allowed}
+
+.primary-btn.small{padding:8px 18px;display:none}
+
+.author{color:var(--muted);font-size:14px}
+
+.rating{font-size:14px;color:#626b61}
+
+.rating span{color:#d99b35}
+
+.status{color:var(--primary);font-weight:700}
+
+.eyebrow{font-size:10px;letter-spacing:.2em;font-weight:700;color:var(--primary);line-height:1.4}
+
+.section-subtitle{color:var(--muted);font-size:14px;margin-top:5px}
+
+.error-message{color:var(--error);font-size:13px}
+
+.page{min-height:100vh;display:flex;flex-direction:column}
+
+.header{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px max(28px,calc((100% - 1180px)/2));background:rgba(255,253,248,.96);border-bottom:1px solid var(--border);flex-wrap:wrap;box-shadow:0 4px 18px #26372f08}
+
+.container{flex:1;width:100%;max-width:1240px;margin:0 auto;padding:46px 32px 60px}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.state-img{width:96px;height:auto}
+
+.state-img.wide{width:160px}
+
+@media (max-width:1024px) {
+  .header{padding-left:24px;padding-right:24px}
+}
+
+@media (max-width:767px) {
+  .header{padding:12px 16px}
+}
+
+@media (max-width:767px) {
+  .container{padding:25px 16px 38px}
+}
+
+@media (max-width:767px) {
+  .primary-btn.small{display:block}
+}
+
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+
+/* Focused visual refresh: Login, Bookshelves, and Top Rated Books */
+
+.error-message{padding:10px 12px;border-radius:8px;background:#fff0ed}
+
+/* Bookshelves: clearer navigation panel and contemporary book tiles */
+
+.status{color:#39745a}
+
+/* Home: Top Rated Books carousel cards */
+
+/* --- Refined classic visual treatment: login, top-rated books, bookshelves --- */

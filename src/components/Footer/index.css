@@ -1,0 +1,12 @@
+/* Styles for Footer. */
+.logo-text span,.footer-brand span{color:var(--primary)}
+
+.footer{text-align:center;padding:30px 16px;color:#7b857d;font-size:13px;border-top:1px solid var(--border);background:#fffdf8}
+
+.footer-brand{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:22px;color:#2c3d33}
+
+.footer-tagline{margin:4px 0 12px;color:var(--muted)}
+
+.footer-links{margin-bottom:4px;color:#59675f;font-weight:600}
+
+.footer-copy{font-size:11px;color:#9a9f98}

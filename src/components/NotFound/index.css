@@ -1,0 +1,8 @@
+/* Styles for NotFound. */
+.not-found{min-height:100vh;display:grid;gap:14px;place-content:center;justify-items:center;text-align:center;padding:24px}
+
+.not-found h1{font-size:34px;color:#293c33}
+
+.not-found p{color:var(--muted);max-width:440px}
+
+.not-found a{margin-top:5px}

@@ -1,0 +1,8 @@
+/* Styles for Loader. */
+.loader-container{display:grid;place-items:center;padding:58px}
+
+.spinner{width:42px;height:42px;border:4px solid #eadbd1;border-top-color:var(--primary);border-radius:50%;animation:spin .9s linear infinite}
+
+@media (prefers-reduced-motion:reduce) {
+  .spinner{animation-duration:3s}
+}

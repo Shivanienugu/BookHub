@@ -9,14 +9,14 @@ BookHub is a responsive React web application that allows users to explore books
 ## 📸 Application Screenshots
 
 ### Login Page
-![BookHub Login](screenshots/login.png)
+![BookHub Login](./screenshots/login.png)
 
 ### Home Page
-![BookHub Home](screenshots/home-top.png)
-![BookHub Home](screenshots/home-books.png)
+![BookHub Home](./screenshots/home-top.png)
+![BookHub Home](./screenshots/home-books.png)
 
 ### Bookshelves Page
-![BookHub Bookshelves](screenshots/bookshelves.png)
+![BookHub Bookshelves](./screenshots/bookshelves.png)
 
 ## 🚀 Features
 
